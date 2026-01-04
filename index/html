@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <title>צנזור קבצי שמע</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+
+    .container {
+      max-width: 420px;
+      margin: 80px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 22px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      font-size: 14px;
+    }
+
+    input[type="file"],
+    input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      font-size: 16px;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #000;
+    }
+
+    .note {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #555;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>צנזור קבצי שמע</h1>
+
+    <label>העלה קובץ שמע (MP3 / WAV)</label>
+    <input type="file" accept=".mp3,.wav">
+
+    <label>זמנים לצנזור (לדוגמה: 00:45-00:48)</label>
+    <input type="text" placeholder="00:45-00:48">
+
+    <button onclick="notReady()">צנזר</button>
+
+    <div class="note">
+      הצנזור יתבצע לאחר חיבור לשרת
+    </div>
+  </div>
+
+  <script>
+    function notReady() {
+      alert("העיבוד יופעל לאחר חיבור לשרת");
+    }
+  </script>
+
+</body>
+</html>
